@@ -1,6 +1,6 @@
 cask "claudemon" do
-  version "1.5.0"
-  sha256 "c0b7ba67bc77f0aac7eeca2684260e585b91244451b4e931bf33ec98eda07522"
+  version "1.5.1"
+  sha256 "8a9bdfee497c179bda1d18e115c79310bbb65807d9e612b65f3edba3d362f77c"
 
   url "https://github.com/keremerkan/claudemon/releases/download/v#{version}/Claudemon.dmg"
   name "Claudemon"
@@ -12,7 +12,7 @@ cask "claudemon" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Claudemon.app"
 
